@@ -46,6 +46,7 @@
         vscode
 
         unstable.antigravity-cli
+        unstable.antigravity-hub
     ];
 
     fonts.packages = with pkgs; [

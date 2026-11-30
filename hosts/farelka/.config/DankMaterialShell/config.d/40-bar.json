@@ -9,7 +9,7 @@
       "screenPreferences": [
         "all"
       ],
-      "showOnLastDisplay": true,
+      "showOnLastDisplay": false,
       "leftWidgets": [
         {
           "id": "launcherButton",
@@ -174,7 +174,7 @@
       "widgetPadding": 8,
       "gothCornersEnabled": false,
       "gothCornerRadiusOverride": true,
-      "gothCornerRadiusValue": 4,
+      "gothCornerRadiusValue": 5,
       "borderEnabled": false,
       "borderColor": "surfaceText",
       "borderOpacity": 1,
@@ -242,7 +242,8 @@
       "islandSatelliteTransparency": 0.58,
       "islandSatelliteGap": 12,
       "islandUseOverlayLayer": false,
-      "islandInteractionMode": "hybrid"
+      "islandInteractionMode": "hybrid",
+      "hideOnLastDisplay": false
     },
     {
       "id": "dot1790451880374",

@@ -1,8 +1,8 @@
 { pkgs, unstable, ... }: 
 
 let
-    dank-calendar = builtins.getFlake "github:AvengeMedia/dankcalendar/ecdfbac5271e68a5989d8d86689fb8c2ea8ddca1";
-    dux-files = builtins.getFlake "github:duxlabs-dev/dux-files/73581769072cd40e539a16c627afe6bb18ae75ad";
+    dux-calendar = builtins.getFlake "github:duxlabs-dev/dux-calendar/stable-2.1";
+    dux-files = builtins.getFlake "github:duxlabs-dev/dux-files/stable-2.1";
 in
 {
     disabledModules = [
@@ -11,7 +11,7 @@ in
     ];
 
     imports = [
-        dank-calendar.nixosModules.default
+        dux-calendar.nixosModules.default
         <nixos-unstable/nixos/modules/services/display-managers/dux-greeter.nix>
         <nixos-unstable/nixos/modules/programs/wayland/dux-shell.nix>
         dux-files.nixosModules.dux-files
@@ -68,7 +68,7 @@ in
     };
     programs.dank-calendar = {
         enable = true;
-        package = dank-calendar.packages.${pkgs.stdenv.hostPlatform.system}.default;
+        package = dux-calendar.packages.${pkgs.stdenv.hostPlatform.system}.default;
         quickshell.package = unstable.quickshell;
     };
     programs.dux-files = {

@@ -1,4 +1,7 @@
 {
+  "notepadUseMonospace": true,
+  "notepadShowLineNumbers": false,
+  "notepadTransparencyOverride": -1,
   "bluetoothMprisEnabled": true,
   "clockFormat": "24h",
   "configVersion": 42,

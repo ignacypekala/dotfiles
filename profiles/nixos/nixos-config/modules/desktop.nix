@@ -3,6 +3,7 @@
     imports = [
         ./cursor.nix
         ./dms.nix
+        ./printing.nix
     ];
 
     environment.systemPackages = with pkgs; [

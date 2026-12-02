@@ -26,7 +26,7 @@
         librewolf
 
         signal-desktop
-        vesktop
+        unstable.vesktop
 
         gimp
         obs-studio

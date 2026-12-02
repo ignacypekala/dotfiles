@@ -2,6 +2,7 @@
   "notepadUseMonospace": true,
   "notepadShowLineNumbers": false,
   "notepadTransparencyOverride": -1,
+  "clipboardClickToPaste": true,
   "bluetoothMprisEnabled": true,
   "clockFormat": "24h",
   "configVersion": 42,

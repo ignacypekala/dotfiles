@@ -33,7 +33,7 @@
 	},
 	"flags": {
 		"audioOutputSampleRate": false,
-		"disableHardwareMediaKeys": true,
+		"disableHardwareMediaKeys": false,
 		"disableSandbox": true,
 		"enableWaylandSupport": true,
 		"gpuRasterization": true
@@ -66,7 +66,7 @@
 	},
 	"menuBar": false,
 	"minimizeOnClose": false,
-	"mpris": true,
+	"mpris": false,
 	"notifications": false,
 	"playBackControl": true,
 	"singleInstance": true,
@@ -86,7 +86,7 @@
 	"updateFrequency": 500,
 	"windowBounds": {
 		"width": 1058,
-		"height": 931
+		"height": 1874
 	},
 	"__internal__": {
 		"migrations": {

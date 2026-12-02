@@ -17,6 +17,9 @@
         pv
         htop
 
+        man-pages
+        man-pages-posix
+
         stow
         bat
         btop

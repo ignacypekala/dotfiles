@@ -36,7 +36,7 @@ hl.bind(combo(mod, "E"), hl.dsp.exec_cmd(run_cmd(programs.fileManager)))
 -- TODO: enter a submap where META + TAB cycles island activities
 hl.bind(
     combo(mod, "RETURN"),
-    hl.dsp.exec_cmd(run_cmd("ghostty +new-window") )
+    hl.dsp.exec_cmd(run_cmd("ghostty +new-window"))
 )
 
 hl.bind(combo(mod, "H"), hl.dsp.focus({ direction = "left" }))
@@ -171,22 +171,26 @@ hl.bind("XF86AudioPrev", hl.dsp.exec_cmd("playerctl previous"), { locked = true 
 
 hl.bind("Print", hl.dsp.exec_cmd("dms screenshot region --no-file --no-confirm --reset --no-notify"))
 
-local ctrl_w = hl.bind("CTRL + W", hl.dsp.send_shortcut({mods = "CTRL", key = "BACKSPACE"}))
+local ctrl_w = hl.bind("CTRL + W", hl.dsp.send_shortcut({ mods = "CTRL", key = "BACKSPACE" }))
 
-hl.on('window.active', function()
-    local workspace = hl.get_active_workspace()
-    if workspace == nil then
-        return
-    end
-
+function ctrl_w_check()
     local window = hl.get_active_window()
     if window == nil then
         return
     end
 
+    local workspace = hl.get_active_workspace()
+    if workspace == nil then
+        return
+    end
+
     local disabled = workspace.name == "game" or has_value(window.tags, "terminal*")
     ctrl_w:set_enabled(not disabled)
-end)
+end
+
+hl.on('window.active', ctrl_w_check)
+hl.on('config.reloaded', ctrl_w_check)
+hl.on('workspace.active', ctrl_w_check)
 
 hl.bind("SUPER + space", function()
     hl.dispatch(hl.dsp.window.cycle_next({

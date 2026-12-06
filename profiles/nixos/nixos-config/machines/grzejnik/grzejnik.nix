@@ -24,5 +24,19 @@ in
         efi.canTouchEfiVariables = true;
     };
 
+    services.pipewire.wireplumber.extraConfig= {
+        "50-usb-speakers-no-suspend" = {
+            "monitor.alsa.rules" = [ {
+                    matches = [ {
+                        "node.name" = "alsa_output.usb-C-Media_Electronics_Inc._USB-00.analog-stereo";
+                    } ];
+                    actions.update-props = {
+                        "session.suspend-timeout-seconds" = 0;
+                    };
+                }
+            ];
+        };
+    };
+
     system.stateVersion = "26.05";
 }

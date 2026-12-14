@@ -35,7 +35,7 @@
       "borderColor": "surfaceText",
       "borderOpacity": 1,
       "borderThickness": 1,
-      "launcherEnabled": true,
+      "launcherEnabled": false,
       "launcherLogoMode": "os",
       "launcherLogoCustomPath": "",
       "launcherLogoColorOverride": "",

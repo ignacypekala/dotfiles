@@ -9,17 +9,18 @@
           "all"
         ],
         "syncPositionAcrossScreens": true,
-        "style": "overlap",
+        "style": "digital",
         "transparency": 0,
         "weight": 0,
-        "twoTone": true,
+        "twoTone": false,
         "showDate": true,
         "showDigitalSeconds": false,
         "showAnalogNumbers": false,
         "showAnalogSeconds": true,
         "autoPosition": false,
         "colorMode": "default",
-        "customColor": "#ffffff"
+        "customColor": "#ffffff",
+        "fontFamily": "DM Serif Display"
       },
       "name": "Clock"
     },
@@ -103,17 +104,18 @@
           "all"
         ],
         "syncPositionAcrossScreens": true,
-        "style": "overlap",
+        "style": "digital",
         "transparency": 0,
         "weight": 0,
-        "twoTone": true,
+        "twoTone": false,
         "showDate": true,
         "showDigitalSeconds": false,
         "showAnalogNumbers": false,
         "showAnalogSeconds": true,
         "autoPosition": false,
         "colorMode": "default",
-        "customColor": "#ffffff"
+        "customColor": "#ffffff",
+        "fontFamily": "DM Serif Display"
       },
       "name": "Clock"
     },

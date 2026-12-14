@@ -20,7 +20,9 @@
         "autoPosition": false,
         "colorMode": "default",
         "customColor": "#ffffff",
-        "fontFamily": "DM Serif Display"
+        "fontFamily": "DM Serif Display",
+        "colorMode": "primary",
+        "italic": false
       },
       "name": "Clock"
     },
@@ -80,14 +82,15 @@
       }
     },
     {
-      "id": "lock_power",
+      "id": "lw_1796804952913_c1uumixnq",
       "widgetType": "lockPower",
+      "name": "Power",
       "enabled": false,
       "config": {
+        "syncPositionAcrossScreens": true,
         "displayPreferences": [
           "all"
         ],
-        "syncPositionAcrossScreens": true,
         "shape": "round"
       }
     }
@@ -115,7 +118,9 @@
         "autoPosition": false,
         "colorMode": "default",
         "customColor": "#ffffff",
-        "fontFamily": "DM Serif Display"
+        "fontFamily": "DM Serif Display",
+        "colorMode": "primary",
+        "italic": false
       },
       "name": "Clock"
     },
@@ -163,14 +168,15 @@
       }
     },
     {
-      "id": "lock_power",
+      "id": "lw_1796804952913_c1uumixnq",
       "widgetType": "lockPower",
+      "name": "Power",
       "enabled": false,
       "config": {
+        "syncPositionAcrossScreens": true,
         "displayPreferences": [
           "all"
         ],
-        "syncPositionAcrossScreens": true,
         "shape": "round"
       }
     },

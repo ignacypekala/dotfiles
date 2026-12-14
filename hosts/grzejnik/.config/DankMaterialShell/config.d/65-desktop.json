@@ -1,0 +1,23 @@
+{
+  "desktopWidgetInstances": [
+    {
+      "id": "dw_1796745244882_fumxe947c",
+      "widgetType": "desktopClock",
+      "name": "Clock",
+      "enabled": true,
+      "config": {
+        "style": "digital",
+        "transparency": 0,
+        "colorMode": "custom",
+        "customColor": "#f0e9e1",
+        "showDate": true,
+        "showAnalogNumbers": false,
+        "showAnalogSeconds": true,
+        "displayPreferences": [
+          "all"
+        ],
+        "fontFamily": "DM Serif Display"
+      }
+    }
+  ]
+}

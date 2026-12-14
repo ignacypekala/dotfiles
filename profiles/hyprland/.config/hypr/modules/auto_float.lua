@@ -15,7 +15,7 @@ local events = {
         {
             title = "Extension: (Bitwarden Password Manager) - Bitwarden — LibreWolf",
             dimensions = {
-                x = 400, y = 600
+                x = 400, y = 550
             },
             position = { "left", "up" },
             focus = true

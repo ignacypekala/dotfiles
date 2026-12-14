@@ -131,7 +131,7 @@
       "w": 3.5,
       "h": 1,
       "instanceId": "mwfd1yftods64whz1z15r5h291v9x",
-      "deviceName": "software:DP-2",
+      "deviceName": "ddc:i2c-7",
       "col": 0.5,
       "row": 6
     },
@@ -141,7 +141,7 @@
       "w": 3.5,
       "h": 1,
       "instanceId": "mwfd20rlbw47etp2oonsnrbvo7qon",
-      "deviceName": "software:DP-4",
+      "deviceName": "ddc:i2c-9",
       "col": 4,
       "row": 6
     }

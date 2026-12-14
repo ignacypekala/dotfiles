@@ -17,7 +17,7 @@ Here's an overview of the repo structure:
 │   │   ├── tmux
 │   │   └── ...
 │   └── .local
-│       └── bin                 // some scripts which I use
+│       └── bin                 // scripts
 ├── hosts                       // sourced based on the hostname
 │   ├── farelka
 │   ├── grzejnik
@@ -28,8 +28,7 @@ Here's an overview of the repo structure:
         └── nixos-config
             ├── assets
             ├── machines        // host-specific
-            ├── modules         // sourced by machine or profile configs
-            └── profiles
+            └── modules
 ```
 
 ## Highlights

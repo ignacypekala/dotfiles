@@ -2,19 +2,17 @@
 
 let
     dux-calendar = builtins.getFlake "github:duxlabs-dev/dux-calendar/stable-2.1";
-    dux-files = builtins.getFlake "github:duxlabs-dev/dux-files/stable-2.1";
 in
 {
     disabledModules = [
-        "services/display-managers/dms-greeter.nix"
-        "programs/wayland/dms-shell.nix"
+        "services/display-managers/dux-greeter.nix"
+        "programs/wayland/dux-shell.nix"
     ];
 
     imports = [
         dux-calendar.nixosModules.default
         <nixos-unstable/nixos/modules/services/display-managers/dux-greeter.nix>
         <nixos-unstable/nixos/modules/programs/wayland/dux-shell.nix>
-        dux-files.nixosModules.dux-files
     ];
 
     programs.dux-shell = {
@@ -80,8 +78,6 @@ in
         };
         portal = {
             enable = true;
-            preferred = true;
-            desktop = "hyprland";
         };
     };
 }

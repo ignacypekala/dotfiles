@@ -42,7 +42,7 @@ return {
                 capabilities = capabilities,
                 cmd = {
                     "clangd",
-                    "--fallback-style=webkit",
+                    "--fallback-style=google",
                     "--query-driver=/**/*"
                 }
             })

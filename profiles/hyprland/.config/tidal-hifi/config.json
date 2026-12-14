@@ -3,7 +3,8 @@
 	"advanced": {
 		"tidalUrl": "https://tidal.com",
 		"controllerType": "mediaSessionController",
-		"userAgent": "default"
+		"userAgent": "default",
+		"notificationImageDownscaling": false
 	},
 	"api": true,
 	"apiSettings": {
@@ -69,6 +70,7 @@
 	"mpris": false,
 	"notifications": false,
 	"playBackControl": true,
+	"preventSleep": true,
 	"singleInstance": true,
 	"skipArtists": false,
 	"skippedArtists": [
@@ -80,17 +82,19 @@
 	],
 	"startMinimized": false,
 	"staticWindowTitle": false,
+	"showCustomTitlebar": false,
 	"theme": "none",
 	"trayIcon": true,
 	"trayIconPath": "",
 	"updateFrequency": 500,
+	"windowTransparency": false,
 	"windowBounds": {
-		"width": 1058,
-		"height": 1874
+		"width": 950,
+		"height": 1036
 	},
 	"__internal__": {
 		"migrations": {
-			"version": "7.0.1"
+			"version": "8.1.3"
 		}
 	}
 }

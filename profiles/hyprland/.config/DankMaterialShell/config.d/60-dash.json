@@ -67,11 +67,11 @@
       "panelRows": 3
     },
     "media": {
-      "cardBackgrounds": true,
-      "albumArtBackdrop": false,
       "playerStyle": "material",
-      "titleFont": "Notable",
-      "artStyle": "disc"
+      "titleFont": "DM Serif Display",
+      "artStyle": "disc",
+      "albumArtBackdrop": false,
+      "cardBackgrounds": true
     }
   },
   "dashCards": [

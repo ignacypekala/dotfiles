@@ -127,7 +127,7 @@
           "enabled": true,
           "showSwap": false,
           "showInGb": true,
-          "background": false
+          "minimumWidth": false
         },
         {
           "id": "controlCenterButton",
@@ -235,7 +235,9 @@
       "islandSatelliteTransparency": 0.58,
       "islandSatelliteGap": 12,
       "islandUseOverlayLayer": false,
-      "islandInteractionMode": "hybrid"
+      "islandInteractionMode": "hybrid",
+      "islandDashTabs": true,
+      "islandMediaLyrics": true
     },
     {
       "id": "dot1790451880374",

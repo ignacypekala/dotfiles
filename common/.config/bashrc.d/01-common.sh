@@ -11,6 +11,8 @@ if fzf --version >/dev/null 2>&1; then
     eval "$(fzf --bash)"
 fi
 
+export CMAKE_EXPORT_COMPILE_COMMANDS=1
+
 project_roots=(
     "$HOME"
     "$HOME/laby"

@@ -1,4 +1,4 @@
-{ config, pkgs, unstable, ... }:
+{ config, pkgs, ... }:
 
 let
     pwndbg = builtins.getFlake"github:pwndbg/pwndbg/cdbcd885cd801a7e10abcfcc6f763ab287cfd000";

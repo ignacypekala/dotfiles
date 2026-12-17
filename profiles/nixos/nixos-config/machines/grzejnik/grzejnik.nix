@@ -1,8 +1,5 @@
 { config, ... }:
 
-let
-    unstable = import <nixos-unstable> { config = config.nixpkgs.config; };
-in
 {
     imports = [
         ./hardware-configuration.nix
@@ -12,7 +9,6 @@ in
         ../../modules/nvidia.nix
         ../../modules/quiet-boot.nix
     ];
-    _module.args.unstable = unstable;
 
     networking.hostName = "grzejnik";
 

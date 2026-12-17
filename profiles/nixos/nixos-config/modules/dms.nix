@@ -1,28 +1,12 @@
-{ pkgs, unstable, ... }: 
+{ pkgs, ... }: 
 
-let
-    dux-calendar = builtins.getFlake "github:duxlabs-dev/dux-calendar/stable-2.1";
-in
 {
-    disabledModules = [
-        "services/display-managers/dux-greeter.nix"
-        "programs/wayland/dux-shell.nix"
-    ];
-
-    imports = [
-        dux-calendar.nixosModules.default
-        <nixos-unstable/nixos/modules/services/display-managers/dux-greeter.nix>
-        <nixos-unstable/nixos/modules/programs/wayland/dux-shell.nix>
-    ];
-
     programs.dux-shell = {
         enable = true;
         systemd = {
             enable = true;
             restartIfChanged = true;
         };
-        package = unstable.dux-shell;
-        quickshell.package = unstable.quickshell;
     };
     services.displayManager.dux-greeter = {
         enable = true;
@@ -61,13 +45,9 @@ in
         configFiles = [
             "/home/ignacy/.config/dank-greeter/settings.json"
         ];
-        package = unstable.dux-greeter;
-        quickshell.package = unstable.quickshell;
     };
-    programs.dank-calendar = {
+    programs.dux-calendar = {
         enable = true;
-        package = dux-calendar.packages.${pkgs.stdenv.hostPlatform.system}.default;
-        quickshell.package = unstable.quickshell;
     };
     programs.dux-files = {
         enable = true;

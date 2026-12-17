@@ -1,4 +1,4 @@
-{ pkgs, unstable, ... }:
+{ pkgs, ... }:
 {
     imports = [
         ./cursor.nix
@@ -24,9 +24,10 @@
 
         # apps
         librewolf
+        google-chrome
 
         signal-desktop
-        unstable.vesktop
+        vesktop
 
         gimp
         obs-studio
@@ -46,8 +47,7 @@
         # lord forgive me for I am about to sin
         vscode
 
-        unstable.antigravity-cli
-        unstable.antigravity-hub
+        antigravity-hub
     ];
 
     fonts.packages = with pkgs; [

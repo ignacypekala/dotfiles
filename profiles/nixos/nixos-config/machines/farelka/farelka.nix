@@ -1,8 +1,5 @@
 { config, lib, pkgs, ... }:
 
-let
-    unstable = import <nixos-unstable> { config = config.nixpkgs.config; };
-in
 {
     imports = [
         ./hardware-configuration.nix
@@ -15,7 +12,6 @@ in
         ../../modules/windows.nix
         ../../modules/ctf.nix
     ];
-    _module.args.unstable = unstable;
 
     # networking
     networking = {

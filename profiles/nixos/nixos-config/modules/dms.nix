@@ -60,4 +60,5 @@
             enable = true;
         };
     };
+    programs.dux-search.enable = true;
 }

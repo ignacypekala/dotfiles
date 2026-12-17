@@ -10,7 +10,7 @@
     },
     {
       "id": "wallpaper",
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "weather",
@@ -22,7 +22,7 @@
     },
     {
       "id": "notifications",
-      "enabled": false
+      "enabled": true
     },
     {
       "id": "settings",

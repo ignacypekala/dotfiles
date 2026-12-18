@@ -8,6 +8,7 @@ require("modules.keybinds")
 
 require("modules.window_rules")
 require("modules.quick_access")
+require("modules.dms_island")
 require("modules.auto_float")
 require("modules.style_maximized")
 

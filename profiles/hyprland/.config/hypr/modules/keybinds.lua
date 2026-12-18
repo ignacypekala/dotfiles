@@ -17,8 +17,9 @@ hl.bind(combo(mod, "Z"), hl.dsp.window.fullscreen({ mode = "maximized", action =
 hl.bind(combo(mod, "F"), hl.dsp.window.fullscreen({ mode = "fullscreen", action = "toggle" }))
 hl.bind(combo(mod, "V"), hl.dsp.window.float({ action = "toggle" }))
 
-hl.bind(combo(mod, "R"), hl.dsp.exec_cmd("dms ipc call spotlight toggleWith apps"))
-hl.bind(combo(mod, "S"), hl.dsp.exec_cmd("dms ipc call spotlight toggleWith all"))
+hl.bind(combo(mod, "R"), hl.dsp.exec_cmd("dms ipc call spotlight toggleWith all"))
+hl.bind(combo(mod, "S"), hl.dsp.exec_cmd("dms ipc call spotlight toggleWith files"))
+hl.bind(combo(mod, "W"), hl.dsp.exec_cmd("dms ipc call spotlight openQuery !"))
 
 hl.bind(combo(mod, "C"), hl.dsp.exec_cmd("dms ipc call control-center toggle"))
 hl.bind(combo(mod, "SHIFT", "C"), hl.dsp.exec_cmd("dms ipc call powermenu toggle"))
@@ -170,7 +171,7 @@ hl.bind("Print", hl.dsp.exec_cmd("dms screenshot region --no-file --no-confirm -
 
 local ctrl_w = hl.bind("CTRL + W", hl.dsp.send_shortcut({ mods = "CTRL", key = "BACKSPACE" }))
 
-function ctrl_w_check()
+local function ctrl_w_check()
     local window = hl.get_active_window()
     if window == nil then
         return

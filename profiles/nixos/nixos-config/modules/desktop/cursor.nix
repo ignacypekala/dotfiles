@@ -2,7 +2,7 @@
     environment.systemPackages = [
         (pkgs.stdenv.mkDerivation {
             name = "custom-hyprcursor-bibata";
-            src = ./assets/Bibata-Modern-Ice; 
+            src = ../assets/Bibata-Modern-Ice; 
 
             installPhase = ''
                 mkdir -p $out/share/icons/Bibata-Modern-Ice

@@ -4,9 +4,9 @@
     imports = [
         ./hardware-configuration.nix
         ../../common.nix
-        ../../modules/desktop.nix
-        ../../modules/steam.nix
-        ../../modules/nvidia.nix
+        ../../modules/desktop/desktop.nix
+        ../../modules/desktop/steam.nix
+        ../../modules/desktop/nvidia.nix
         ../../modules/quiet-boot.nix
     ];
 

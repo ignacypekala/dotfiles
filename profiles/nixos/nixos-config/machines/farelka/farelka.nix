@@ -6,10 +6,10 @@
         ./secure-boot.nix
         ./webcam.nix
         ../../common.nix
-        ../../modules/desktop.nix
-        ../../modules/steam.nix
+        ../../modules/desktop/desktop.nix
+        ../../modules/desktop/steam.nix
+        ../../modules/desktop/windows.nix
         ../../modules/quiet-boot.nix
-        ../../modules/windows.nix
         ../../modules/ctf.nix
     ];
 

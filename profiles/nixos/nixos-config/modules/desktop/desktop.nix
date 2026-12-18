@@ -1,9 +1,9 @@
 { pkgs, ... }:
 {
     imports = [
+        ../printing.nix
         ./cursor.nix
         ./dms.nix
-        ./printing.nix
         ./xdg.nix
     ];
 

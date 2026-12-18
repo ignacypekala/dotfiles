@@ -1,9 +1,8 @@
 hl.window_rule({
     name           = "suppress-maximize-events",
-    match          = { class = ".*", float = true },
+    match          = { class = ".*" },
     suppress_event = "maximize",
 })
-
 
 -- Fix some dragging issues with XWayland
 hl.window_rule({
@@ -28,8 +27,8 @@ hl.window_rule({
 })
 
 hl.window_rule({
-    name  = "classify-steam-apps-as-games",
-    match = { initial_class = "steam_app_\\d+" },
+    name    = "classify-steam-apps-as-games",
+    match   = { initial_class = "steam_app_\\d+" },
     content = "game"
 
 })

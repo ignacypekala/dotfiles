@@ -37,6 +37,7 @@
         pinta
         kdePackages.kolourpaint
         mpv
+        libreoffice
 
         yt-dlp
         kid3

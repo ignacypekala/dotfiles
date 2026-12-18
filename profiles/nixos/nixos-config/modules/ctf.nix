@@ -16,6 +16,6 @@ in
         pwntools
         hyx
         bvi
-        python313Packages.pwntools
+        python314Packages.pwntools
     ];
 }

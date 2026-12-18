@@ -4,6 +4,7 @@
         ./cursor.nix
         ./dms.nix
         ./printing.nix
+        ./xdg.nix
     ];
 
     environment.systemPackages = with pkgs; [
@@ -35,6 +36,7 @@
         qimgv
         pinta
         kdePackages.kolourpaint
+        mpv
 
         yt-dlp
         kid3
@@ -86,15 +88,6 @@
         "${pkgs.gtk3}/share/gsettings-schemas/${pkgs.gtk3.name}"
         "${pkgs.gsettings-desktop-schemas}/share/gsettings-schemas/${pkgs.gsettings-desktop-schemas.name}"
     ];
-
-    xdg.terminal-exec = {
-        enable = true;
-        settings = {
-            default = [
-                "ghostty.desktop"
-            ];
-        };
-    };
 
     # for mtp devices
     services.gvfs.enable = true;

@@ -6,8 +6,8 @@ hl.config({
         kb_options = "",
         kb_rules = "",
 
-        repeat_delay = 300,
-        repeat_rate = 50,
+        repeat_delay = 400,
+        repeat_rate = 30,
 
         follow_mouse = 2,
         float_switch_override_focus = 0,

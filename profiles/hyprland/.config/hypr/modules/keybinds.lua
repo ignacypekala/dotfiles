@@ -120,7 +120,6 @@ hl.bind(combo(mod, "CTRL", "D"), function()
         end
     else
         -- Restore
-        dbg.log(dbgfile, "Restoring")
         for _, monitor in ipairs(monitors) do
             hl.dispatch(hl.dsp.focus({ monitor = monitor }))
             hl.dispatch(hl.dsp.focus({ workspace = workspaces_before_minimize[monitor.name] }))

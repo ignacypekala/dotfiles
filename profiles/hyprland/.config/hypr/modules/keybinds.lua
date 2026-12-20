@@ -66,17 +66,18 @@ end)
 -- selector sometimes resolved to an empty workspace on a different monitor.
 local get_next_free_workspace_id = function()
     local workspaces = hl.get_workspaces()
-    local max_id = math.mininteger
-    for _, workspace in ipairs(workspaces) do
-        if workspace.id ~= nil and workspace.id > max_id then
-            max_id = workspace.id
+    if workspaces == nil then
+        return 0
+    end
+
+    local i = 1
+    while i < math.maxinteger do
+        if hl.get_workspace(i) == nil then
+            break
         end
+        i = i + 1
     end
-    local next_id = max_id + 1
-    if max_id < 0 then
-        next_id = 0
-    end
-    return next_id
+    return i
 end
 
 hl.bind(combo(mod, "D"), function()

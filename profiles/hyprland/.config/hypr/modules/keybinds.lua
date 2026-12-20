@@ -89,7 +89,7 @@ end)
 
 -- Focus empty workspaes on all monitors. Restore previous set of focused
 -- workspaces on next use.
-local workspaces_before_minimize = {}
+local workspaces_before_minimize = nil
 local focused_monitor_before_minimize = nil
 hl.bind(combo(mod, "CTRL", "D"), function()
     local monitors_empty = true
@@ -102,8 +102,9 @@ hl.bind(combo(mod, "CTRL", "D"), function()
         end
     end
 
-    if (not monitors_empty) or next(workspaces_before_minimize) == nil then
+    if (not monitors_empty) or workspaces_before_minimize == nil then
         -- Minimize
+        workspaces_before_minimize = {}
         local current = hl.get_active_monitor()
         if (current ~= nil) then
             focused_monitor_before_minimize = current.id
@@ -118,11 +119,12 @@ hl.bind(combo(mod, "CTRL", "D"), function()
         end
     else
         -- Restore
+        dbg.log(dbgfile, "Restoring")
         for _, monitor in ipairs(monitors) do
             hl.dispatch(hl.dsp.focus({ monitor = monitor }))
-            hl.dispatch(hl.dsp.focus({ workspace = "name:" .. workspaces_before_minimize[monitor.name] }))
+            hl.dispatch(hl.dsp.focus({ workspace = workspaces_before_minimize[monitor.name] }))
         end
-        workspaces_before_minimize = {}
+        workspaces_before_minimize = nil
         hl.dispatch(hl.dsp.focus({ monitor = focused_monitor_before_minimize }))
         focused_monitor_before_minimize = nil
     end

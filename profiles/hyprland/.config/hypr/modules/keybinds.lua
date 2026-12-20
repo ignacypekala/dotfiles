@@ -68,7 +68,7 @@ local get_next_free_workspace_id = function()
     local workspaces = hl.get_workspaces()
     local max_id = math.mininteger
     for _, workspace in ipairs(workspaces) do
-        if workspace.id > max_id then
+        if workspace.id ~= nil and workspace.id > max_id then
             max_id = workspace.id
         end
     end

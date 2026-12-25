@@ -144,6 +144,24 @@
       "deviceName": "ddc:i2c-9",
       "col": 4,
       "row": 6
+    },
+    {
+      "id": "builtin_cups",
+      "enabled": true,
+      "w": 3.5,
+      "h": 4,
+      "col": 0.5,
+      "row": 0,
+      "page": 1
+    },
+    {
+      "id": "builtin_display_profiles",
+      "enabled": true,
+      "w": 3.5,
+      "h": 4,
+      "page": 1,
+      "col": 4,
+      "row": 0
     }
   ],
   "controlCenterColumns": 8

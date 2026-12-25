@@ -73,10 +73,10 @@
         {
           "id": "focusedWindow",
           "enabled": true,
-          "focusedWindowCompactMode": false,
           "focusedWindowShowIcon": true,
           "focusedWindowSize": 1,
-          "background": false
+          "background": false,
+          "focusedWindowShowAppName": true
         }
       ],
       "centerWidgets": [
@@ -117,17 +117,32 @@
           "background": false
         },
         {
-          "id": "cpuUsage",
+          "id": "sysmon",
           "enabled": true,
-          "minimumWidth": true,
-          "background": false
+          "background": false,
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "cpu",
+              "vals": [
+                "usage"
+              ]
+            }
+          ]
         },
         {
-          "id": "memUsage",
+          "id": "sysmon",
           "enabled": true,
-          "showSwap": false,
-          "showInGb": true,
-          "minimumWidth": false
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "memory",
+              "vals": [
+                "used"
+              ],
+              "percent": false
+            }
+          ]
         },
         {
           "id": "controlCenterButton",
@@ -153,6 +168,10 @@
           "enabled": true,
           "overflowMode": "section",
           "background": false
+        },
+        {
+          "id": "vpn",
+          "enabled": false
         }
       ],
       "spacing": 4,
@@ -219,7 +238,7 @@
       "islandOuterGap": 0,
       "islandSatellitesEnabled": true,
       "islandSatelliteGothCorners": true,
-      "batteryColorMode": "theme",
+      "batteryColorMode": "lowcharging",
       "islandAlongOffset": 0,
       "islandRouteLauncher": "island",
       "islandRouteControlCenter": "island",
@@ -305,9 +324,9 @@
         {
           "id": "focusedWindow",
           "enabled": true,
-          "focusedWindowCompactMode": false,
           "focusedWindowShowIcon": true,
-          "focusedWindowSize": 1
+          "focusedWindowSize": 1,
+          "focusedWindowShowAppName": true
         }
       ],
       "centerWidgets": [
@@ -345,13 +364,30 @@
           "enabled": true
         },
         {
-          "id": "cpuUsage",
-          "enabled": true
+          "id": "sysmon",
+          "enabled": true,
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "cpu",
+              "vals": [
+                "usage"
+              ]
+            }
+          ]
         },
         {
-          "id": "memUsage",
+          "id": "sysmon",
           "enabled": true,
-          "showSwap": false
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "memory",
+              "vals": [
+                "used"
+              ]
+            }
+          ]
         },
         {
           "id": "notificationButton",

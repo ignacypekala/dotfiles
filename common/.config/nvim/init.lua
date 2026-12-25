@@ -38,7 +38,7 @@ vim.opt.fillchars = {
 }
 
 
-vim.opt.colorcolumn = "80"
+vim.opt.colorcolumn = "80,100"
 
 vim.opt.expandtab = true
 vim.opt.shiftwidth = 4

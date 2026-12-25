@@ -49,6 +49,7 @@
         # lord forgive me for I am about to sin
         vscode
 
+        seer
         antigravity-hub
     ];
 

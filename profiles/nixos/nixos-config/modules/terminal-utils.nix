@@ -10,6 +10,7 @@
         gnumake
         cmake
         bash
+        gdb
         tree
         file
         zip

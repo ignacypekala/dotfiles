@@ -41,7 +41,6 @@
 
         yt-dlp
         kid3
-        puddletag
 
         wezterm
         ghostty

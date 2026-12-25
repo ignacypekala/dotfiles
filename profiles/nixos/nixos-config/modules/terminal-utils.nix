@@ -47,4 +47,8 @@
             openssl
         ];
     };
+
+    # For some reasonw with the update of python to 3.15 this started to fail:
+    # https://github.com/NixOS/nixpkgs/issues/499166
+    documentation.doc.enable = false;
 }

@@ -36,7 +36,7 @@
 
         cargo
         nodejs
-        python3
+        python315
         jdk
         typst
     ];

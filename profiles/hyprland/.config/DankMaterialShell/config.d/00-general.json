@@ -7,7 +7,8 @@
   "clipboardClickToPaste": true,
   "bluetoothMprisEnabled": true,
   "clockFormat": "24h",
-  "configVersion": 42,
+  "configVersion": 52,
+  "fontWeight": 400,
   "motionEffect": 3,
   "appIdSubstitutions": [],
   "cursorSettings": {

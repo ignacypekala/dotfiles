@@ -1,4 +1,6 @@
 {
+  "motionDuration": 0,
+  "iconThemeDark": "System Default",
   "dashTabs": [
     {
       "id": "overview",

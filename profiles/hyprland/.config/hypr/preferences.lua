@@ -1,7 +1,7 @@
 return {
-    mainMod = "SUPER",
+    mainMod = DEBUG and 'ALT' or 'SUPER',
     programs = {
-        terminal    = "ghostty",
+        terminal    = DEBUG and 'alacritty' or 'ghostty +new-window',
         fileManager = "dfiles",
         browser     = "librewolf",
         imageViewer = "qimgv"

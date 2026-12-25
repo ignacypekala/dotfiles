@@ -1,3 +1,3 @@
 return function (app)
-    return "uwsm app " .. app
+    return (DEBUG and "" or "uwsm app ") .. app
 end

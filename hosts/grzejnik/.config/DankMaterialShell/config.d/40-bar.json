@@ -225,7 +225,7 @@
       "surfaceColor": "default",
       "islandCompactThickness": 28,
       "barInsetPadding": 4,
-      "islandPalette": "default",
+      "islandPalette": "dim",
       "islandHighContrast": false,
       "islandSatellitePosition": "edges",
       "islandSatelliteBackground": false,

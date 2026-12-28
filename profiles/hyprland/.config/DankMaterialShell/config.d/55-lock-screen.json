@@ -21,7 +21,6 @@
         "colorMode": "default",
         "customColor": "#ffffff",
         "fontFamily": "DM Serif Display",
-        "colorMode": "primary",
         "italic": false
       },
       "name": "Clock"
@@ -119,7 +118,6 @@
         "colorMode": "default",
         "customColor": "#ffffff",
         "fontFamily": "DM Serif Display",
-        "colorMode": "primary",
         "italic": false
       },
       "name": "Clock"

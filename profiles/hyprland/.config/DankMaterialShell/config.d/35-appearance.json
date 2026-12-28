@@ -1,4 +1,15 @@
 {
+  "darkSurfaceStyle": "standard",
+  "interfaceStyle": "expressive",
+  "blurBorderEnabled": true,
+  "blurEnabled": false,
+  "blurBorderSeeded": true,
+  "screenCornersEnabled": true,
+  "screenCornerRadius": 17,
+  "screenCornersOverFullscreen": false,
+  "focusRingEnabled": true,
+  "settingsWindowLayout": "integrated",
+  "matugenSurfaceTint": "low",
   "motionDuration": 0,
   "iconThemeDark": "System Default",
   "dashTabs": [

@@ -33,7 +33,7 @@ hl.bind(combo(mod, "E"), hl.dsp.exec_cmd(run_cmd(programs.fileManager)))
 -- TODO: enter a submap where META + TAB cycles island activities
 hl.bind(
     combo(mod, "RETURN"),
-    hl.dsp.exec_cmd(run_cmd("ghostty +new-window"))
+    hl.dsp.exec_cmd(run_cmd(programs.terminal))
 )
 
 hl.bind(combo(mod, "H"), hl.dsp.focus({ direction = "left" }))
